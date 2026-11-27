@@ -38,7 +38,11 @@ These guidelines apply to changes in this repository. Keep changes focused and c
 
 ## Commit messages
 
-- Write commit messages in English.
+- Write commit subjects and bodies in English, including suggested messages. When reporting commits to the user, quote their original English subjects without translating them.
 - Start the subject directly with the feature or change being made. Do not use a type or scope prefix such as `feat:` or `fix:`.
 - Capitalize the first letter of the subject and keep the summary clear and concise.
 - Put any supporting details on following lines rather than extending the subject.
+
+## Commit authorization
+
+- Create commits only when the user explicitly requests or approves them. A request to implement, fix, or validate changes does not authorize a commit.
